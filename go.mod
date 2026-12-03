@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/urlegit instead.
 module github.com/xmidt-org/urlegit
 
 go 1.20

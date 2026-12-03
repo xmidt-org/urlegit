@@ -1,10 +1,13 @@
 # urlegit
 
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/urlegit](https://github.com/rdkcentral/urlegit).
+> Please open issues and pull requests there.
+
 URLegit is a library for validating URLs.
 
 
-[![Build Status](https://github.com/xmidt-org/urlegit/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/urlegit/actions/workflows/ci.yml)
-[![codecov.io](https://codecov.io/github/xmidt-org/urlegit/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/urlegit?branch=main)
 [![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/urlegit/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/release/xmidt-org/urlegit.svg)](https://github.com/xmidt-org/urlegit/releases)
 [![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/urlegit)](https://pkg.go.dev/github.com/xmidt-org/urlegit)
